@@ -1,0 +1,21 @@
+{
+ "corpus": "ng/ebonyi/acts",
+ "path": "nigeria/ebonyi/acts",
+ "acts": 2,
+ "future_branch": "future",
+ "publisher": "Ebonyi State Government",
+ "name": "Ebonyi State",
+ "code": "NG-EB",
+ "language": "en",
+ "coverage": "2 acts, 2 dated versions from 2021-11-11 to 2024-12-30; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2021-11-11",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Ebonyi State Government.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
